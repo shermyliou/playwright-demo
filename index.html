@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>珍珠控飲料站</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>珍珠控飲料站</h1>
+    <div class="cart-badge">
+      🧋 <span data-testid="cart-count">0</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="product-grid">
+
+      <article class="product-card" data-id="0" data-price="65">
+        <div class="product-emoji">🧋</div>
+        <h2 class="product-name">珍珠奶茶</h2>
+        <p class="product-price" data-testid="price-0">NT$65</p>
+        <button data-testid="add-to-cart-0">加入購物車</button>
+      </article>
+
+      <article class="product-card" data-id="1" data-price="70">
+        <div class="product-emoji">🍵</div>
+        <h2 class="product-name">芋頭奶茶</h2>
+        <p class="product-price" data-testid="price-1">NT$70</p>
+        <button data-testid="add-to-cart-1">加入購物車</button>
+      </article>
+
+      <article class="product-card" data-id="2" data-price="75">
+        <div class="product-emoji">☕</div>
+        <h2 class="product-name">黑糖拿鐵</h2>
+        <p class="product-price" data-testid="price-2">NT$75</p>
+        <button data-testid="add-to-cart-2">加入購物車</button>
+      </article>
+
+    </section>
+
+    <aside class="cart-panel">
+      <h2>購物車</h2>
+      <ul data-testid="cart-items" class="cart-items"></ul>
+      <div class="cart-total">
+        總計：<span data-testid="cart-total">NT$0</span>
+      </div>
+      <button data-testid="checkout-btn" class="checkout-btn">結帳</button>
+    </aside>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
